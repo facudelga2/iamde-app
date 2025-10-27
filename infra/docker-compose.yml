@@ -1,0 +1,32 @@
+services:
+  db:
+    image: postgres:15
+    container_name: iamde_db
+    environment:
+      POSTGRES_USER: iamde_dev_user
+      POSTGRES_PASSWORD: iamde_dev_pass
+      POSTGRES_DB: iamde_dev
+    ports:
+      - "5433:5432"     # <<< EXPONGO LA DB EN 5433 DEL HOST
+    volumes:
+      - dbdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U iamde_dev_user -d iamde_dev"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  pgadmin:
+    image: dpage/pgadmin4:8
+    container_name: iamde_pgadmin
+    environment:
+      PGADMIN_DEFAULT_EMAIL: facundodelgado2510@gmail.com
+      PGADMIN_DEFAULT_PASSWORD: admin
+    ports:
+      - "5050:80"       # <<< SOLO ESTO; NADA DE 5432/5433 AQUÍ
+    depends_on:
+      - db
+
+volumes:
+  dbdata:
+

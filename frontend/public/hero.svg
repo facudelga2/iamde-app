@@ -1,0 +1,47 @@
+<svg width="1600" height="600" viewBox="0 0 1600 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b5fa5"/>
+      <stop offset="1" stop-color="#083a66"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0b5fa5" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#0b5fa5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e63946" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#e63946" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="600" fill="url(#g1)"/>
+
+  <!-- olas suaves -->
+  <path d="M0,420 C300,360 420,520 800,460 C1180,400 1280,520 1600,460 L1600,600 L0,600 Z" fill="url(#g2)"/>
+  <path d="M0,470 C280,430 460,560 800,510 C1140,460 1320,560 1600,520 L1600,600 L0,600 Z" fill="url(#g2)" opacity="0.6"/>
+
+  <!-- círculo acento rojo tenue -->
+  <circle cx="1300" cy="160" r="160" fill="url(#g3)" filter="url(#blur)"/>
+
+  <!-- ícono tipo campus/edificio -->
+  <g transform="translate(180,160)" fill="white" opacity="0.95">
+    <rect x="0" y="220" width="420" height="20" rx="10"/>
+    <rect x="50" y="80" width="60" height="140" rx="8"/>
+    <rect x="160" y="40" width="60" height="180" rx="8"/>
+    <rect x="270" y="100" width="60" height="120" rx="8"/>
+    <rect x="380" y="60" width="60" height="160" rx="8"/>
+    <polygon points="30,80 80,40 130,80 130,100 30,100"/>
+    <polygon points="140,40 190,0 240,40 240,60 140,60"/>
+    <polygon points="250,100 300,60 350,100 350,120 250,120"/>
+  </g>
+
+  <!-- líneas decorativas -->
+  <g stroke="white" stroke-opacity="0.2">
+    <path d="M100,120 H500"/>
+    <path d="M100,150 H480"/>
+    <path d="M100,180 H420"/>
+  </g>
+</svg>

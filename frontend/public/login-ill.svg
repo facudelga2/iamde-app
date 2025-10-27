@@ -1,0 +1,54 @@
+<svg width="1400" height="900" viewBox="0 0 1400 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4f7fb"/>
+      <stop offset="1" stop-color="#eaf1f9"/>
+    </linearGradient>
+    <linearGradient id="primary" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0b5fa5"/>
+      <stop offset="1" stop-color="#083a66"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1400" height="900" fill="url(#bg)"/>
+
+  <!-- formas de fondo -->
+  <circle cx="1180" cy="140" r="120" fill="#0b5fa5" opacity="0.08"/>
+  <circle cx="1220" cy="180" r="70" fill="#e63946" opacity="0.12"/>
+  <rect x="80" y="620" width="1240" height="140" rx="24" fill="#0b5fa5" opacity="0.06"/>
+
+  <!-- tarjeta de login ilustrativa -->
+  <g transform="translate(260,180)">
+    <rect width="880" height="520" rx="24" fill="white" stroke="#dbe2ee"/>
+    <rect x="560" y="60" width="260" height="28" rx="6" fill="#eef3f9"/>
+    <rect x="560" y="110" width="220" height="14" rx="6" fill="#eef3f9"/>
+    <rect x="560" y="140" width="180" height="14" rx="6" fill="#eef3f9"/>
+
+    <!-- formulario ficticio -->
+    <rect x="560" y="200" width="260" height="44" rx="10" fill="#f6f9fd" stroke="#dbe2ee"/>
+    <rect x="560" y="260" width="260" height="44" rx="10" fill="#f6f9fd" stroke="#dbe2ee"/>
+    <rect x="560" y="320" width="140" height="44" rx="10" fill="url(#primary)"/>
+    <rect x="710" y="320" width="110" height="44" rx="10" fill="#eef3f9"/>
+
+    <!-- alumnos estilo flat -->
+    <g transform="translate(80,100)">
+      <!-- alumno 1 -->
+      <circle cx="120" cy="100" r="60" fill="#0b5fa5" opacity="0.12"/>
+      <rect x="80" y="140" width="80" height="120" rx="16" fill="url(#primary)"/>
+      <circle cx="120" cy="120" r="24" fill="#ffd7b5"/>
+      <rect x="96" y="188" width="48" height="12" rx="6" fill="white" opacity="0.7"/>
+
+      <!-- alumno 2 -->
+      <circle cx="260" cy="60" r="50" fill="#e63946" opacity="0.12"/>
+      <rect x="220" y="100" width="80" height="120" rx="16" fill="#0b5fa5"/>
+      <circle cx="260" cy="80" r="22" fill="#ffcf99"/>
+      <rect x="236" y="148" width="48" height="12" rx="6" fill="white" opacity="0.7"/>
+
+      <!-- alumno 3 -->
+      <circle cx="400" cy="140" r="60" fill="#0b5fa5" opacity="0.12"/>
+      <rect x="360" y="180" width="80" height="120" rx="16" fill="#083a66"/>
+      <circle cx="400" cy="160" r="24" fill="#ffcf99"/>
+      <rect x="376" y="228" width="48" height="12" rx="6" fill="white" opacity="0.7"/>
+    </g>
+  </g>
+</svg>
